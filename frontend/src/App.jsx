@@ -29,11 +29,6 @@ function App() {
 
       <main className="hero" id="invoice">
         <div className="hero-content">
-          <span className="eyebrow">
-            <span className="status-dot"></span>
-            AI-POWERED INVOICING
-          </span>
-
           <h1>
             Invoicing,
             <br />
@@ -47,14 +42,7 @@ function App() {
           </p>
 
           <form className="invoice-form" onSubmit={handleSubmit}>
-            <div className="form-header">
-              <div>
-                <span className="form-label">GET STARTED</span>
-                <h2>Describe your invoice</h2>
-              </div>
-
-              <span className="ai-label">✦ AI ASSISTANT</span>
-            </div>
+            <h2>Describe your invoice</h2>
 
             <textarea
               value={invoiceText}

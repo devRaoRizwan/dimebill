@@ -1,0 +1,45 @@
+:root {
+  /* Base palette */
+  --paper: #faf8f2;
+  --paper-card: #fffef9;
+  --white: #ffffff;
+  --ink: #161513;
+  --ink-hover: #2a2723;
+  --muted: #6f6a61;
+  --muted-light: #a39b8d;
+  --border: #e8e2d6;
+  --border-dashed: #cfc7b8;
+  --stamp: #b42318;
+  --stamp-bg: #fdf1f0;
+
+  /* Surfaces */
+  --color-bg: var(--paper);
+  --color-surface: #f3efe5;
+  --color-card-bg: var(--paper-card);
+
+  /* Text */
+  --color-text: var(--ink);
+  --color-text-muted: var(--muted);
+  --color-heading: var(--ink);
+  --color-heading-accent: var(--stamp);
+  --color-placeholder: var(--muted-light);
+
+  /* Borders and focus */
+  --color-border: var(--border);
+  --color-header-border: var(--border);
+  --color-focus: var(--ink);
+
+  /* Buttons */
+  --color-btn-bg: var(--ink);
+  --color-btn-bg-hover: var(--ink-hover);
+  --color-btn-text: var(--white);
+
+  /* Status stamps */
+  --color-stamp: var(--stamp);
+  --color-stamp-bg: var(--stamp-bg);
+
+  /* Fonts */
+  --font-heading: Georgia, "Times New Roman", serif;
+  --font-body: Arial, Helvetica, sans-serif;
+  --font-mono: ui-monospace, Menlo, Consolas, monospace;
+}
